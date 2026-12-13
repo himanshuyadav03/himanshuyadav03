@@ -21,9 +21,11 @@ I build LLM-powered applications, retrieval-augmented generation (RAG) systems, 
 ## Selected projects
 
 - **[Finance Analytics Chatbot](https://github.com/himanshuyadav03/finance_chatbot)** — Natural language to SQL, metadata retrieval, SQL validation, and conversational memory.
-- **Study Buddy** — Document question answering with semantic retrieval, FAISS, local LLMs, and FastAPI.
-- **Multi-Node AI Chatbot** — Conversational workflows using LangGraph.
-- **Customer Churn Prediction** — Supervised classification and interactive predictions using Streamlit.
+- **[Study Buddy](https://github.com/himanshuyadav03/-Study-Buddy-Ask-Questions-on-Your-Notes-)** — Document question answering with semantic retrieval, FAISS, local LLMs, and FastAPI.
+- **[Multi-Node AI Chatbot](https://github.com/himanshuyadav03/multi-node-chat-bot)** — Conversational workflows using LangGraph.
+- **[LLM RAG QA Bot](https://github.com/himanshuyadav03/LLM-RAG-QA-BOT)** — Modular document retrieval with LangChain, FastEmbed, FAISS and Groq.
+- **[AI Medical Diagnosis System](https://github.com/himanshuyadav03/AI-POWERED-MEDICAL-DIAGNOSIS-SYSTEM)** — Educational machine learning inference demo with five prediction tasks.
+- **[Agent Performance Summary Generator](https://github.com/himanshuyadav03/Agent-Performance-Summary-Generator-)** — Call-center performance analytics and reporting.
 
 ## Currently exploring
 
